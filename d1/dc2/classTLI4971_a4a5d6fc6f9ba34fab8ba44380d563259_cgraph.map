@@ -1,0 +1,15 @@
+<map id="TLI4971::reset" name="TLI4971::reset">
+<area shape="rect" id="Node000001" title="Resets sensor to factory settings." alt="" coords="5,105,120,131"/>
+<area shape="rect" id="Node000002" href="$d1/dc2/classTLI4971.html#a58bb7aafe8e5e69fb632e2311cd1ed8f" title="Turn on sensor supply, initialy reads sensor configuration and checks if sensor can be configurated." alt="" coords="168,80,285,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,107,154,101,154,106,121,112"/>
+<area shape="rect" id="Node000007" href="$d1/dc2/classTLI4971.html#a489c0e1c2223a25091b42b034075aa60" title="Ends sensor library Turn off sensor supply." alt="" coords="174,129,279,155"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="121,124,160,130,160,135,120,129"/>
+<area shape="rect" id="Node000003" href="$d7/d99/classtli4971_1_1Sici.html#ae52c1ab3bd332ee441f42d3c5ed40498" title=" " alt="" coords="360,5,503,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="250,78,288,58,332,39,357,32,358,37,334,45,290,63,252,82"/>
+<area shape="rect" id="Node000004" href="$d7/d99/classtli4971_1_1Sici.html#a611fc7d6a532b66bc62a2c0d396c8f64" title=" " alt="" coords="366,55,497,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="285,83,352,74,352,80,286,88"/>
+<area shape="rect" id="Node000005" href="$d7/d99/classtli4971_1_1Sici.html#a2fe282c7ca4c2c384eed97c8cb24ddff" title=" " alt="" coords="333,104,529,129"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="286,97,320,101,319,106,285,102"/>
+<area shape="rect" id="Node000006" href="$d7/d99/classtli4971_1_1Sici.html#af9fba059a9f5df9dc4ce2db57d4d473a" title=" " alt="" coords="345,153,518,179"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="261,103,286,114,334,138,361,147,359,152,332,143,284,119,259,108"/>
+</map>

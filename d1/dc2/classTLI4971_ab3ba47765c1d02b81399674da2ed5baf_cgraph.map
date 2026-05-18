@@ -1,0 +1,5 @@
+<map id="TLI4971::ocdPolling" name="TLI4971::ocdPolling">
+<area shape="rect" id="Node000001" title="If polling is used as OCD mode this function will perform the polling. Needs to be called repeatedly,..." alt="" coords="5,5,153,31"/>
+<area shape="rect" id="Node000002" href="$d1/dc2/classTLI4971.html#a272c5ecf2685e1d565ccb846346f6a02" title="Reads sensor outputs and calculates current value. If Software OCD is used, this function can trigger..." alt="" coords="201,5,312,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="154,15,188,15,188,21,154,21"/>
+</map>
